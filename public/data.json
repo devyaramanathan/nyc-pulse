@@ -1,8 +1,8 @@
 {
-  "issue": 154,
-  "week": "Week of December 6, 2026",
+  "issue": 155,
+  "week": "Week of December 8, 2026",
   "geo": "New York City",
-  "generated": "2026-12-06",
+  "generated": "2026-12-08",
   "velocity_colors": {
     "rocketing": "#FF2D78",
     "surging": "#9B5DE5",
@@ -20,42 +20,31 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.567,
-      "y": 0.392,
-      "sz": 4.7
+      "x": 0.633,
+      "y": 0.235,
+      "sz": 4.2
     },
     {
-      "word": "how to bbq right",
+      "word": "how-to geek",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.554,
-      "y": 0.719,
-      "sz": 5.0
+      "x": 0.062,
+      "y": 0.227,
+      "sz": 4.2
     },
     {
-      "word": "never lie",
+      "word": "what is love",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.105,
-      "y": 0.094,
-      "sz": 4.6
-    },
-    {
-      "word": "the housemaid's secret",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.721,
-      "y": 0.467,
-      "sz": 4.1
+      "x": 0.367,
+      "y": 0.846,
+      "sz": 5.7
     },
     {
       "word": "bronxshoes",
@@ -64,9 +53,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.396,
-      "y": 0.218,
-      "sz": 4.5
+      "x": 0.707,
+      "y": 0.93,
+      "sz": 4.0
+    },
+    {
+      "word": "personal trainer near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.78,
+      "y": 0.776,
+      "sz": 5.1
     },
     {
       "word": "mad mabel",
@@ -75,9 +75,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.663,
-      "y": 0.531,
-      "sz": 4.1
+      "x": 0.734,
+      "y": 0.65,
+      "sz": 4.2
     },
     {
       "word": "thursday night football tonight",
@@ -86,9 +86,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.383,
-      "y": 0.61,
-      "sz": 4.7
+      "x": 0.635,
+      "y": 0.09,
+      "sz": 4.1
     },
     {
       "word": "the billionaire's intern",
@@ -97,42 +97,31 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.708,
-      "y": 0.41,
-      "sz": 4.3
+      "x": 0.64,
+      "y": 0.146,
+      "sz": 4.8
     },
     {
-      "word": "how-to",
+      "word": "how to train your dragon",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.789,
-      "y": 0.27,
-      "sz": 4.2
+      "x": 0.086,
+      "y": 0.314,
+      "sz": 5.3
     },
     {
-      "word": "a dog's perfect christmas",
+      "word": "the things we leave unfinished",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.636,
-      "y": 0.137,
-      "sz": 5.4
-    },
-    {
-      "word": "chase bank",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.165,
-      "y": 0.259,
-      "sz": 4.7
+      "x": 0.584,
+      "y": 0.069,
+      "sz": 5.3
     },
     {
       "word": "a bronx tale",
@@ -141,9 +130,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.667,
-      "y": 0.412,
-      "sz": 4.2
+      "x": 0.683,
+      "y": 0.287,
+      "sz": 4.0
+    },
+    {
+      "word": "tow truck near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.813,
+      "y": 0.264,
+      "sz": 4.3
     },
     {
       "word": "craving the wrong brother: the one savage touch duet",
@@ -152,9 +152,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.558,
-      "y": 0.744,
-      "sz": 4.1
+      "x": 0.208,
+      "y": 0.839,
+      "sz": 4.5
     },
     {
       "word": "the tonight show starring jimmy fallon",
@@ -163,9 +163,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.48,
-      "y": 0.186,
-      "sz": 5.8
+      "x": 0.758,
+      "y": 0.148,
+      "sz": 4.3
     },
     {
       "word": "exit lane: an 831 stories romance",
@@ -174,42 +174,31 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.219,
-      "y": 0.539,
-      "sz": 4.8
-    },
-    {
-      "word": "how to lose a guy in 10 days",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.23,
-      "y": 0.141,
-      "sz": 4.1
-    },
-    {
-      "word": "the simple path to wealth: your road map to financial independence and a rich, free life",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.633,
-      "y": 0.422,
+      "x": 0.418,
+      "y": 0.108,
       "sz": 5.3
     },
     {
-      "word": "manhattan",
+      "word": "making money",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.206,
-      "y": 0.152,
-      "sz": 4.9
+      "x": 0.589,
+      "y": 0.917,
+      "sz": 5.3
+    },
+    {
+      "word": "proactivity",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.575,
+      "y": 0.344,
+      "sz": 6.0
     },
     {
       "word": "bronchitis",
@@ -218,9 +207,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.2,
-      "y": 0.926,
-      "sz": 4.1
+      "x": 0.304,
+      "y": 0.326,
+      "sz": 4.5
+    },
+    {
+      "word": "welding classes near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.216,
+      "y": 0.272,
+      "sz": 4.3
     },
     {
       "word": "every summer after",
@@ -229,9 +229,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.237,
-      "y": 0.135,
-      "sz": 4.4
+      "x": 0.918,
+      "y": 0.613,
+      "sz": 4.5
     },
     {
       "word": "patrick christys",
@@ -240,9 +240,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.623,
-      "y": 0.5,
-      "sz": 5.2
+      "x": 0.633,
+      "y": 0.305,
+      "sz": 4.6
     },
     {
       "word": "magnolia wu unfolds it all",
@@ -251,31 +251,31 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.82,
+      "x": 0.528,
       "y": 0.19,
-      "sz": 4.5
+      "sz": 4.1
     },
     {
-      "word": "glucose revolution: the life-changing power of balancing your blood sugar",
+      "word": "once upon a broken heart",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.939,
-      "y": 0.197,
-      "sz": 4.4
-    },
-    {
-      "word": "thor",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.177,
-      "y": 0.793,
+      "x": 0.745,
+      "y": 0.722,
       "sz": 5.7
+    },
+    {
+      "word": "4d film",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.23,
+      "y": 0.703,
+      "sz": 5.9
     },
     {
       "word": "bronx and banco",
@@ -284,9 +284,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.907,
-      "y": 0.491,
-      "sz": 5.5
+      "x": 0.846,
+      "y": 0.064,
+      "sz": 4.5
+    },
+    {
+      "word": "hebrew classes near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.897,
+      "y": 0.123,
+      "sz": 4.5
     },
     {
       "word": "the troop",
@@ -295,9 +306,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.583,
-      "y": 0.362,
-      "sz": 5.7
+      "x": 0.891,
+      "y": 0.784,
+      "sz": 4.3
     },
     {
       "word": "entertainment tonight",
@@ -306,9 +317,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.152,
-      "y": 0.37,
-      "sz": 5.9
+      "x": 0.759,
+      "y": 0.682,
+      "sz": 5.1
     },
     {
       "word": "tanya bush",
@@ -317,31 +328,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.672,
-      "y": 0.209,
-      "sz": 5.8
+      "x": 0.678,
+      "y": 0.765,
+      "sz": 4.3
     },
     {
-      "word": "how to learn korean",
+      "word": "joby martin",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.369,
-      "y": 0.922,
-      "sz": 4.1
-    },
-    {
-      "word": "the great mental models: general thinking concepts",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.512,
-      "y": 0.354,
-      "sz": 5.5
+      "x": 0.907,
+      "y": 0.423,
+      "sz": 4.3
     },
     {
       "word": "the bronx",
@@ -350,8 +350,19 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.216,
-      "y": 0.481,
+      "x": 0.912,
+      "y": 0.642,
+      "sz": 5.4
+    },
+    {
+      "word": "car rental near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.801,
+      "y": 0.368,
       "sz": 5.8
     },
     {
@@ -361,9 +372,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.931,
-      "y": 0.902,
-      "sz": 4.6
+      "x": 0.488,
+      "y": 0.659,
+      "sz": 5.1
     },
     {
       "word": "jason rantz",
@@ -372,263 +383,252 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.327,
-      "y": 0.726,
-      "sz": 5.9
+      "x": 0.106,
+      "y": 0.853,
+      "sz": 4.5
     },
     {
-      "word": "mad mabel book",
+      "word": "what is love actually about",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.554,
-      "y": 0.342,
-      "sz": 6.0
-    },
-    {
-      "word": "mad mabel summary",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.46,
-      "y": 0.435,
-      "sz": 4.4
-    },
-    {
-      "word": "a dog's perfect christmas cast",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.619,
-      "y": 0.735,
-      "sz": 5.6
-    },
-    {
-      "word": "a dogs perfect christmas",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.831,
-      "y": 0.544,
+      "x": 0.711,
+      "y": 0.696,
       "sz": 5.1
     },
     {
-      "word": "chase bank near me",
+      "word": "what is possible love about",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.874,
-      "y": 0.841,
+      "x": 0.344,
+      "y": 0.625,
+      "sz": 4.8
+    },
+    {
+      "word": "what is the name of erica's love interest in a maple valley christmas?",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.493,
+      "y": 0.707,
+      "sz": 4.7
+    },
+    {
+      "word": "what is die my love about",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.59,
+      "y": 0.465,
       "sz": 4.1
     },
     {
-      "word": "chase bank login",
+      "word": "mad mabel reviews",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.374,
-      "y": 0.289,
-      "sz": 5.2
+      "x": 0.77,
+      "y": 0.465,
+      "sz": 5.9
     },
     {
-      "word": "chase bank customer service",
+      "word": "how to train your dragon live action",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.892,
-      "y": 0.917,
-      "sz": 4.4
+      "x": 0.772,
+      "y": 0.353,
+      "sz": 6.0
     },
     {
-      "word": "chase bank hours",
+      "word": "a bronx tale cast",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.642,
-      "y": 0.534,
-      "sz": 4.6
-    },
-    {
-      "word": "chase bank nyc",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.138,
-      "y": 0.238,
-      "sz": 5.3
-    },
-    {
-      "word": "chase bank customer service number",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.722,
-      "y": 0.744,
-      "sz": 5.5
-    },
-    {
-      "word": "chase bank online",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.427,
-      "y": 0.24,
+      "x": 0.77,
+      "y": 0.756,
       "sz": 5.4
     },
     {
-      "word": "chase bank routing number",
+      "word": "bronchitis symptoms",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.942,
-      "y": 0.357,
-      "sz": 4.3
-    },
-    {
-      "word": "chase bank name",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.568,
-      "y": 0.711,
-      "sz": 5.7
-    },
-    {
-      "word": "chase bank customer service phone number",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.117,
-      "y": 0.098,
+      "x": 0.278,
+      "y": 0.317,
       "sz": 5.1
     },
     {
-      "word": "chase bank careers",
+      "word": "bronchitis contagious",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.732,
-      "y": 0.699,
+      "x": 0.661,
+      "y": 0.149,
       "sz": 5.2
     },
     {
-      "word": "closest chase bank",
+      "word": "is bronchitis contagious",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.167,
-      "y": 0.054,
+      "x": 0.155,
+      "y": 0.907,
+      "sz": 5.5
+    },
+    {
+      "word": "what is bronchitis",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.095,
+      "y": 0.581,
       "sz": 5.3
     },
     {
-      "word": "is chase bank 24 hour customer service phone number",
+      "word": "bronchitis treatment",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.478,
-      "y": 0.213,
+      "x": 0.363,
+      "y": 0.88,
+      "sz": 5.2
+    },
+    {
+      "word": "acute bronchitis",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.43,
+      "y": 0.485,
+      "sz": 5.9
+    },
+    {
+      "word": "how long does bronchitis last",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.549,
+      "y": 0.859,
+      "sz": 5.9
+    },
+    {
+      "word": "symptoms of bronchitis",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.761,
+      "y": 0.63,
+      "sz": 5.8
+    },
+    {
+      "word": "bronchitis vs pneumonia",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.726,
+      "y": 0.063,
       "sz": 4.2
     }
   ],
   "edges": [],
   "ghost_edges": [
     {
-      "a": 5,
-      "b": 33,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 5,
-      "b": 34,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 9,
+      "a": 2,
       "b": 35,
       "a_ghost": true,
       "b_ghost": true
     },
     {
-      "a": 9,
-      "b": 36,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 10,
-      "b": 37,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 10,
-      "b": 42,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 10,
-      "b": 38,
-      "a_ghost": true,
-      "b_ghost": true
-    },
-    {
-      "a": 10,
+      "a": 8,
       "b": 39,
       "a_ghost": true,
       "b_ghost": true
     },
     {
-      "a": 10,
+      "a": 17,
+      "b": 41,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
+      "b": 42,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
+      "b": 43,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
       "b": 44,
       "a_ghost": true,
       "b_ghost": true
     },
     {
-      "a": 10,
+      "a": 17,
+      "b": 46,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
+      "b": 48,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
       "b": 45,
       "a_ghost": true,
       "b_ghost": true
     },
     {
-      "a": 10,
-      "b": 46,
+      "a": 17,
+      "b": 47,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 17,
+      "b": 49,
       "a_ghost": true,
       "b_ghost": true
     }
