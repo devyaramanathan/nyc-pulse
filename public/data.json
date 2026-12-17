@@ -1,8 +1,8 @@
 {
-  "issue": 162,
-  "week": "Week of December 16, 2026",
+  "issue": 163,
+  "week": "Week of December 17, 2026",
   "geo": "New York City",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "velocity_colors": {
     "rocketing": "#FF2D78",
     "surging": "#9B5DE5",
@@ -14,37 +14,92 @@
   "stars": [],
   "ghost": [
     {
+      "word": "new york city fc",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.409,
+      "y": 0.077,
+      "sz": 5.2
+    },
+    {
       "word": "matthew burgess",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.388,
-      "y": 0.237,
-      "sz": 4.1
+      "x": 0.537,
+      "y": 0.052,
+      "sz": 5.1
     },
     {
-      "word": "the seven year slip",
+      "word": "how to change your mind",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.855,
-      "y": 0.458,
+      "x": 0.805,
+      "y": 0.189,
+      "sz": 5.8
+    },
+    {
+      "word": "search engine optimization",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.478,
+      "y": 0.234,
+      "sz": 5.0
+    },
+    {
+      "word": "theo of golden",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.303,
+      "y": 0.95,
+      "sz": 4.0
+    },
+    {
+      "word": "the housemaid's secret",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.725,
+      "y": 0.557,
       "sz": 5.3
     },
     {
-      "word": "emily wilde's encyclopaedia of faeries",
+      "word": "bronxshoes",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.084,
-      "y": 0.081,
-      "sz": 5.8
+      "x": 0.599,
+      "y": 0.138,
+      "sz": 4.8
+    },
+    {
+      "word": "personal trainer near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.088,
+      "y": 0.914,
+      "sz": 5.9
     },
     {
       "word": "craving the wrong brother: the one savage touch duet",
@@ -53,9 +108,9 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.934,
-      "y": 0.278,
-      "sz": 4.3
+      "x": 0.676,
+      "y": 0.097,
+      "sz": 5.9
     },
     {
       "word": "thursday night football tonight",
@@ -64,9 +119,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.864,
-      "y": 0.563,
-      "sz": 4.7
+      "x": 0.915,
+      "y": 0.678,
+      "sz": 4.8
+    },
+    {
+      "word": "new york",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.587,
+      "y": 0.467,
+      "sz": 4.5
     },
     {
       "word": "the billionaire's intern",
@@ -75,31 +141,75 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.888,
-      "y": 0.864,
-      "sz": 5.6
+      "x": 0.526,
+      "y": 0.157,
+      "sz": 4.1
     },
     {
-      "word": "die with zero: getting all you can from your money and your life",
+      "word": "how to bbq right",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.823,
-      "y": 0.395,
-      "sz": 4.5
+      "x": 0.299,
+      "y": 0.195,
+      "sz": 5.1
     },
     {
-      "word": "shell scripting tutorial",
+      "word": "emily wilde's encyclopaedia of faeries",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.628,
-      "y": 0.807,
-      "sz": 5.9
+      "x": 0.266,
+      "y": 0.534,
+      "sz": 4.9
+    },
+    {
+      "word": "julie smith",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.795,
+      "y": 0.56,
+      "sz": 4.4
+    },
+    {
+      "word": "chase bank",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.147,
+      "y": 0.369,
+      "sz": 5.3
+    },
+    {
+      "word": "a bronx tale",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.65,
+      "y": 0.799,
+      "sz": 4.9
+    },
+    {
+      "word": "tow truck near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.856,
+      "y": 0.28,
+      "sz": 5.8
     },
     {
       "word": "the troop",
@@ -108,8 +218,8 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.41,
-      "y": 0.895,
+      "x": 0.592,
+      "y": 0.937,
       "sz": 5.2
     },
     {
@@ -119,97 +229,20 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.43,
-      "y": 0.164,
-      "sz": 5.3
+      "x": 0.559,
+      "y": 0.885,
+      "sz": 4.9
     },
     {
-      "word": "magnolia wu unfolds it all",
+      "word": "corridor nyc",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.577,
-      "y": 0.143,
-      "sz": 4.1
-    },
-    {
-      "word": "the creative act: a way of being",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.409,
-      "y": 0.805,
-      "sz": 4.2
-    },
-    {
-      "word": "our perfect storm",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.222,
-      "y": 0.792,
-      "sz": 4.6
-    },
-    {
-      "word": "entertainment tonight",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.073,
-      "y": 0.812,
-      "sz": 4.7
-    },
-    {
-      "word": "tanya bush",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.454,
-      "y": 0.476,
-      "sz": 5.5
-    },
-    {
-      "word": "wild dark shore",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.363,
-      "y": 0.136,
-      "sz": 5.0
-    },
-    {
-      "word": "what is chrysalis?",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.154,
-      "y": 0.847,
-      "sz": 5.5
-    },
-    {
-      "word": "patrick christys",
-      "score": 0,
-      "velocity": 0.0,
-      "tier": "ghost",
-      "color": "#2A2A3A",
-      "borough": null,
-      "x": 0.723,
-      "y": 0.247,
-      "sz": 5.8
+      "x": 0.525,
+      "y": 0.31,
+      "sz": 4.5
     },
     {
       "word": "exit lane: an 831 stories romance",
@@ -218,55 +251,332 @@
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.541,
-      "y": 0.822,
+      "x": 0.659,
+      "y": 0.265,
+      "sz": 5.4
+    },
+    {
+      "word": "how-to geek",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.889,
+      "y": 0.417,
+      "sz": 5.0
+    },
+    {
+      "word": "jim curtis",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.742,
+      "y": 0.721,
+      "sz": 4.4
+    },
+    {
+      "word": "electric vehicles explained",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.668,
+      "y": 0.259,
+      "sz": 5.6
+    },
+    {
+      "word": "manhattan",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.495,
+      "y": 0.141,
+      "sz": 4.5
+    },
+    {
+      "word": "bronchitis",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.169,
+      "y": 0.882,
+      "sz": 4.7
+    },
+    {
+      "word": "welding classes near me",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.356,
+      "y": 0.586,
+      "sz": 4.6
+    },
+    {
+      "word": "our perfect storm",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.909,
+      "y": 0.705,
+      "sz": 5.4
+    },
+    {
+      "word": "entertainment tonight",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.825,
+      "y": 0.629,
+      "sz": 5.2
+    },
+    {
+      "word": "performance indicator",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.127,
+      "y": 0.598,
+      "sz": 4.2
+    },
+    {
+      "word": "magnolia wu unfolds it all",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.227,
+      "y": 0.559,
+      "sz": 5.3
+    },
+    {
+      "word": "how to lose a guy in 10 days",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.071,
+      "y": 0.606,
+      "sz": 4.4
+    },
+    {
+      "word": "shell scripting tutorial",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.733,
+      "y": 0.144,
+      "sz": 4.2
+    },
+    {
+      "word": "unreasonable hospitality: the remarkable power of giving people more than they expect",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.139,
+      "y": 0.335,
+      "sz": 5.4
+    },
+    {
+      "word": "thor",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.652,
+      "y": 0.812,
+      "sz": 4.6
+    },
+    {
+      "word": "bronx and banco",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.778,
+      "y": 0.812,
       "sz": 4.9
     },
     {
-      "word": "health design thinking: creating products and services for better health",
+      "word": "hebrew classes near me",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.883,
-      "y": 0.255,
-      "sz": 5.1
+      "x": 0.505,
+      "y": 0.685,
+      "sz": 4.3
     },
     {
-      "word": "forever home",
+      "word": "what to watch this weekend",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.375,
-      "y": 0.117,
-      "sz": 5.1
+      "x": 0.593,
+      "y": 0.917,
+      "sz": 5.9
     },
     {
-      "word": "the midnight feast",
+      "word": "patrick christys",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.207,
-      "y": 0.315,
+      "x": 0.65,
+      "y": 0.649,
+      "sz": 5.6
+    },
+    {
+      "word": "keychain",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.696,
+      "y": 0.072,
+      "sz": 4.5
+    },
+    {
+      "word": "tanya bush",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.912,
+      "y": 0.066,
+      "sz": 5.8
+    },
+    {
+      "word": "do it yourself",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.543,
+      "y": 0.796,
       "sz": 5.5
     },
     {
-      "word": "jason rantz",
+      "word": "girl in pieces",
       "score": 0,
       "velocity": 0.0,
       "tier": "ghost",
       "color": "#2A2A3A",
       "borough": null,
-      "x": 0.899,
-      "y": 0.926,
+      "x": 0.663,
+      "y": 0.9,
+      "sz": 4.3
+    },
+    {
+      "word": "the bronx",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.9,
+      "y": 0.195,
+      "sz": 4.3
+    },
+    {
+      "word": "affordable dentist near me of dallas",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.488,
+      "y": 0.734,
+      "sz": 5.4
+    },
+    {
+      "word": "what is chrysalis?",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.841,
+      "y": 0.492,
       "sz": 5.5
+    },
+    {
+      "word": "peter pan goes wrong",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.713,
+      "y": 0.291,
+      "sz": 4.4
+    },
+    {
+      "word": "theo of golden book",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.25,
+      "y": 0.396,
+      "sz": 4.1
+    },
+    {
+      "word": "theo of golden reviews",
+      "score": 0,
+      "velocity": 0.0,
+      "tier": "ghost",
+      "color": "#2A2A3A",
+      "borough": null,
+      "x": 0.403,
+      "y": 0.912,
+      "sz": 4.1
     }
   ],
   "edges": [],
-  "ghost_edges": []
+  "ghost_edges": [
+    {
+      "a": 4,
+      "b": 48,
+      "a_ghost": true,
+      "b_ghost": true
+    },
+    {
+      "a": 4,
+      "b": 49,
+      "a_ghost": true,
+      "b_ghost": true
+    }
+  ]
 }
